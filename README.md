@@ -34,15 +34,3 @@ cd frontend
 npm install
 npm run dev
 ```
-
-## API & Demo Credentials
-
-- **Endpoint:** `POST http://localhost:5000/api/login`
-- **Request Body:** `{ "email": "...", "password": "..." }`
-- **Response:** `{ "token": "<jwt-token>" }` (expires in `1h`)
-
-**Demo user (mocked in `backend/src/server.ts`):**
-- **Email:** `admin@gmail.com`
-- **Password:** `123456`
-
-> Note: This is a practice/learning setup using an in-memory mock user and a hardcoded JWT secret. Do not use as-is in production.
